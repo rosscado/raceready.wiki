@@ -4,11 +4,12 @@ Given a route `R` with of distance `k` in kms and an elevation (gross elevation 
 The higher the resulting value the flatter the route. Conversely, the closer the resulting value is to zero the hillier the route. 
 
 ## Milestones and significant examples
-### 0.15: Flat Sprint Stage
-A day with no significant climbs, maybe minor drags. Shouldn't trouble sprinters.
+### 0.25: Flat Sprint Stage
+A day with no significant climbs, maybe minor drags. won't trouble sprinters.
 
 Examples:
- * `0.15`: Seamus Kennedy Memorial 2018 (6*Ash Hill), `19.0/121`
+ * `0.27`: Seamus Kennedy Memorial 2018 (6*Ash Hill), `121.1/446`
+ * `0.27`: Waller Cup 2016, `98.1/352`
 ### 0.1: Hilly Stage
 Courses with a flatness index of <= 0.1 are considered hilly. This is the standard 1000m elevation gain in 100km benchmark.
 ### 0.85: Medium Mountain Stage
