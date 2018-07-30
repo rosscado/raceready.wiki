@@ -5,4 +5,4 @@ Welcome to the raceready wiki!
 [[Flatness Index]]
 
 # Data Structures
-[[Event Model]]
+[[Data Model]]
