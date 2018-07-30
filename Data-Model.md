@@ -6,7 +6,7 @@ URL:
 organizing club: {...}
 stages:
    - {...}
-
+status: {}
 ```
 ## Club
 ```yaml
@@ -17,7 +17,13 @@ URL:
 ## Stage
 ```yaml
 index:
-distance:
+distance_km:
 start time:
 circuit: {...}
+```
+
+## Status
+```yaml
+state: scheduled|provisional|cancelled|completed
+URL: 
 ```
