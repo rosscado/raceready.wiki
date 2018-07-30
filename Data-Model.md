@@ -6,7 +6,7 @@ URL:
 organizing club: {...}
 stages:
    - {...}
-status: {}
+status: {...}
 ```
 ## Club
 ```yaml
@@ -20,6 +20,14 @@ index:
 distance_km:
 start time:
 circuit: {...}
+```
+### Circuit
+```yaml
+year:
+URL:
+elevation_gain_m:
+distance_km:
+flatness_index:
 ```
 
 ## Status
