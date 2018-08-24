@@ -1,6 +1,7 @@
 This page describes the most important data structures in the application. The application's APIs operate over JSON representations of these objects.
 ## Event
 ```yaml
+id:
 title:
 URL:
 organizing club: {...}
@@ -10,6 +11,7 @@ status: {...}
 ```
 ## Club
 ```yaml
+id:
 title:
 URL:
 ```
