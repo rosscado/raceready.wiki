@@ -8,7 +8,7 @@ organizing club: {...}
 stages:
    - {...}
 status: {...}
-date:
+date: YYYY-MM-DD
 location:
 ```
 ## Club
