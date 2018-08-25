@@ -8,6 +8,8 @@ organizing club: {...}
 stages:
    - {...}
 status: {...}
+date:
+location:
 ```
 ## Club
 ```yaml
@@ -20,8 +22,12 @@ URL:
 ```yaml
 index:
 distance_km:
-start time:
+start_time:
 circuit: {...}
+sign_on:
+   - location:
+     start_time:
+     end_time:
 ```
 ### Circuit
 ```yaml
