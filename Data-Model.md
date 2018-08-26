@@ -10,6 +10,7 @@ stages:
 status: {...}
 date: YYYY-MM-DD
 location: string
+type: road race|time trial|hill climb|criterium|stage race
 ```
 ## Club
 ```yaml
