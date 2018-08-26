@@ -9,7 +9,7 @@ stages:
    - {...}
 status: {...}
 date: YYYY-MM-DD
-location:
+location: string
 ```
 ## Club
 ```yaml
