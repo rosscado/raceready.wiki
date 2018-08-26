@@ -29,6 +29,7 @@ sign_on:
    - location:
      start_time:
      end_time:
+type: road race|time trial|hill climb|criterium
 ```
 ### Circuit
 ```yaml
