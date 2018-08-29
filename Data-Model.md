@@ -23,21 +23,22 @@ URL:
 ```yaml
 index:
 distance_km:
+stage_type: road race|time trial|hill climb|criterium
 start_time:
 circuit: {...}
 sign_on:
    location:
    start_time:
    end_time:
-type: road race|time trial|hill climb|criterium
 ```
 ### Circuit
 ```yaml
-year:
+year_last_used:
 URL:
 elevation_gain_m:
 distance_km:
 flatness_index:
+laps:
 ```
 
 ## Status
