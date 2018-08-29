@@ -21,7 +21,6 @@ URL:
 
 ## Stage
 ```yaml
-index:
 distance_km:
 stage_type: road race|time trial|hill climb|criterium
 start_time:
