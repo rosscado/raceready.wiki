@@ -38,6 +38,7 @@ description:
 distance_km:
 stage_type: road race|time trial|hill climb|criterium
 eligible_categories: [{CATEGORY}]
+handicapped: true|false, default=false, only relevant if len(eligible_categories)>1
 start_time:
 course:
    laps:
