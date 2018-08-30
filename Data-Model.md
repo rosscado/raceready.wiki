@@ -24,7 +24,10 @@ URL:
 distance_km:
 stage_type: road race|time trial|hill climb|criterium
 start_time:
-circuit: {...}
+course:
+   laps:
+   circuit: {...}
+   year_last_used:
 sign_on:
    location:
    start_time:
@@ -32,12 +35,11 @@ sign_on:
 ```
 ### Circuit
 ```yaml
-year_last_used:
+id:
 URL:
 elevation_gain_m:
 distance_km:
 flatness_index:
-laps:
 ```
 
 ## Status
