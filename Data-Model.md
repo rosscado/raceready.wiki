@@ -1,18 +1,43 @@
 This page describes the most important data structures in the application. The application's APIs operate over JSON representations of these objects.
-## Event
+## BaseEvent (abstract)
 ```yaml
 id: uuid
 title: string
 URL: string
-organizing club: {...}
-days:
-   - sign_on: {...}
-     stages: {...}
+organising_club: {...}
 status: {...}
 date: YYYY-MM-DD
 location: string
 event_type: road race|time trial|hill climb|criterium|stage race
 ```
+## OneDayEvent
+```yaml
+id: uuid
+title: string
+URL: string
+organising_club: {...}
+sign_on: {SIGN ON}
+races: [{STAGE},...]
+status: {...}
+date: YYYY-MM-DD
+location: string
+event_type: road race|time trial|hill climb|criterium
+```
+## MultiDayEvent
+```yaml
+id: uuid
+title: string
+URL: string
+organising_club: {...}
+days:
+   - sign_on: {SIGN ON}
+     stages: [{STAGE},...]
+status: {...}
+date: YYYY-MM-DD
+location: string
+event_type: stage race
+```
+
 ## Club
 ```yaml
 id:
@@ -22,7 +47,7 @@ URL:
 
 ## Sign On
 ```yaml
-location:
+venue: the address (preferably resolvable to a building) where sign on will take place, e.g. GAA club, town.
 start_time:
 end_time:
 ```
