@@ -27,7 +27,7 @@ start_time:
 course:
    laps:
    circuit: {...}
-   year_last_used:
+   year_last_used: year this circuit last appeared in the race, ISO 8601 format YYYY
 sign_on:
    location:
    start_time:
