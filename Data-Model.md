@@ -66,9 +66,10 @@ eligible_categories: [{CATEGORY}]
 handicapped: true|false, default=false, only relevant if len(eligible_categories)>1
 title: If the stage has a special title different to the overall event or its index, example: SHA3
 start_time:
+status: {STATUS}
 course:
    laps:
-   circuit: {...}
+   circuit: {CIRCUIT}
    year_last_used: year this circuit last appeared in the race, ISO 8601 format YYYY
 ```
 ### Circuit
