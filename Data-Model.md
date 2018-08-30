@@ -5,8 +5,9 @@ id: uuid
 title: string
 URL: string
 organizing club: {...}
-stages:
-   - {...}
+days:
+   - sign_on: {...}
+     stages: {...}
 status: {...}
 date: YYYY-MM-DD
 location: string
@@ -19,19 +20,29 @@ title:
 URL:
 ```
 
+## Sign On
+```yaml
+location:
+start_time:
+end_time:
+```
+
+## Category
+```yaml
+id: A+|A1|A2|A3|J|A4|W
+description:
+```
+
 ## Stage
 ```yaml
 distance_km:
 stage_type: road race|time trial|hill climb|criterium
+eligible_categories: [{CATEGORY}]
 start_time:
 course:
    laps:
    circuit: {...}
    year_last_used: year this circuit last appeared in the race, ISO 8601 format YYYY
-sign_on:
-   location:
-   start_time:
-   end_time:
 ```
 ### Circuit
 ```yaml
