@@ -36,10 +36,10 @@ sign_on:
 ### Circuit
 ```yaml
 id:
-URL:
-elevation_gain_m:
-distance_km:
-flatness_index:
+URL: web address of the mapped route or segment, e.g. Strava route/segment
+elevation_gain_m: elevation gained (in metres) over one lap of the circuit, e.g. 250
+distance_km: length (in kilometres) of one lap of the circuit, e.g. 12
+flatness_index: computed, indicates how close to flat is the circuit, e.g. 0.15
 ```
 
 ## Status
