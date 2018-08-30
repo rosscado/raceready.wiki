@@ -39,6 +39,7 @@ distance_km:
 stage_type: road race|time trial|hill climb|criterium
 eligible_categories: [{CATEGORY}]
 handicapped: true|false, default=false, only relevant if len(eligible_categories)>1
+title: If the stage has a special title different to the overall event or its index, example: SHA3
 start_time:
 course:
    laps:
