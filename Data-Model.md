@@ -48,8 +48,8 @@ URL:
 ## Sign On
 ```yaml
 venue: the address (preferably resolvable to a building) where sign on will take place, e.g. GAA club, town.
-start_time:
-end_time:
+start_time: YYYY-MM-DD HH:MM
+end_time: YYYY-MM-DD HH:MM
 ```
 
 ## Category
@@ -65,7 +65,7 @@ stage_type: road race|time trial|hill climb|criterium
 eligible_categories: [{CATEGORY}]
 handicapped: true|false, default=false, only relevant if len(eligible_categories)>1
 title: If the stage has a special title different to the overall event or its index, example: SHA3
-start_time:
+start_time: YYYY-MM-DD HH:MM
 status: {STATUS}
 course:
    laps:
