@@ -83,6 +83,6 @@ flatness_index: computed, indicates how close to flat is the circuit, e.g. 0.15
 
 ## Status
 ```yaml
-state: scheduled|provisional|cancelled|completed
+state: provisional|scheduled|confirmed|cancelled|completed
 URL: 
 ```
