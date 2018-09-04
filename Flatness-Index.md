@@ -11,14 +11,14 @@ Examples:
  * `0.27`: Seamus Kennedy Memorial 2018 (6*Ash Hill), `121.1/446`
  * `0.27`: Waller Cup 2016, `98.1/352`
 ### 0.1: Hilly Stage
-Courses with a flatness index of <= 0.1 are considered hilly. This is the standard 1000m elevation gain in 100km benchmark.
-### 0.85: Medium Mountain Stage
+Courses with a flatness index of <= 0.1 are categorised hilly. This is the standard 1000m elevation gain in 100km benchmark.
+### 0.085: Medium Mountain Stage
 A day with multiple major climbs (or lots of smaller climbs).
 
 Examples:
  * `0.085`: Laragh Classic 2017 (2*Wicklow Gap), `95.9/1124`
  * `0.075`: Shay Elliott 2018 (Rathdrum*3, Glenmalure), `157.4/2081`
-### 0.7: Mountain Stage
+### 0.07: Mountain Stage
 A day of relentless major climbs. Only applies to the most difficult races.
 
 Examples:
