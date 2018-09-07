@@ -9,6 +9,7 @@ status: {...}
 date: YYYY-MM-DD
 location: string
 event_type: road race|time trial|hill climb|criterium|stage race
+social_media: {SOCIALMEDIA}
 ```
 ## OneDayEvent
 ```yaml
@@ -38,11 +39,18 @@ location: string
 event_type: stage race
 ```
 
+## Social Media
+```yaml
+handle: "Twitter-style '@' handle"
+hashtag: "Twitter-style '#' hashtag"
+```
+
 ## Club
 ```yaml
 id:
 title:
 URL:
+social_media: {SOCIALMEDIA}
 ```
 
 ## Sign On
