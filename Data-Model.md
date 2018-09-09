@@ -10,6 +10,9 @@ date: YYYY-MM-DD
 location: string
 event_type: road race|time trial|hill climb|criterium|stage race
 social_media: {SOCIALMEDIA}
+registration:
+ methods:
+  - {REGISTRATION METHOD}
 ```
 ## OneDayEvent
 ```yaml
@@ -37,6 +40,13 @@ status: {...}
 date: YYYY-MM-DD
 location: string
 event_type: stage race
+```
+
+## Registration Method
+```yaml
+type: online|ontheday
+url:
+state: open|limited|closed
 ```
 
 ## Social Media
