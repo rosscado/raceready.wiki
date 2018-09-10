@@ -86,6 +86,7 @@ title: If the stage has a special title different to the overall event or its in
 start_time: YYYY-MM-DD HH:MM
 status: {STATUS}
 course:
+   distance_km: the length of the race as stated on promotional material, may differ from laps*circuit
    laps:
    circuit: {CIRCUIT}
    year_last_used: year this circuit last appeared in the race, ISO 8601 format YYYY
@@ -94,6 +95,7 @@ course:
 ```yaml
 id:
 URL: web address of the mapped route or segment, e.g. Strava route/segment
+title: Name of the circuit, if notable (e.g. Strava segment name)
 elevation_gain_m: elevation gained (in metres) over one lap of the circuit, e.g. 250
 distance_km: length (in kilometres) of one lap of the circuit, e.g. 12
 flatness_index: computed, indicates how close to flat is the circuit, e.g. 0.15
